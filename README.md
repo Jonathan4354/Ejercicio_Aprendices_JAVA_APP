@@ -90,4 +90,4 @@ Proyecto académico funcional desarrollado para practicar los fundamentos de Jav
 
 ## 👨‍💻 Autor
 
-Desarrollado con fines educativos.
+Jonathan Andres Jimenez Aguilera - 3311976.
